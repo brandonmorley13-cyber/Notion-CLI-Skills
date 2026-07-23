@@ -1,0 +1,21 @@
+{
+  "_note": "Copy to config/settings.json and fill in your own Notion IDs. Real settings.json + .claude/settings.local.json (token) are git-ignored.",
+  "timezone": "America/Denver",
+  "run_times": { "morning": "06:30", "evening": "21:00" },
+  "github": { "user": "YOUR_GITHUB_USER", "repos": ["your-repo"], "token_env": "GITHUB_TOKEN" },
+  "notion": { "daily_command_page_id": "YOUR_DAILY_COMMAND_PAGE_ID", "home_page_id": "YOUR_HOME_PAGE_ID" },
+  "state_db": { "db_id": "SET_BY_pa.py_provision", "ds_id": "SET_BY_pa.py_provision" },
+  "habits": [
+    {"key": "sleep", "label": "In bed on time", "theme": "Health", "floor": true},
+    {"key": "move",  "label": "Exercise",       "theme": "Health", "floor": true},
+    {"key": "read",  "label": "Read",           "theme": "Growth", "floor": true}
+  ],
+  "themes": [
+    {"name": "Theme A", "rank": 1, "daily_floor": "the non-negotiable", "scoring_rule": "proxy 0-1; how it's scored from a habit/evidence.", "source_ds": ["YOUR_DATA_SOURCE_ID"]},
+    {"name": "Theme B", "rank": 2, "daily_floor": null, "scoring_rule": "proxy 0-1 from GitHub commits + a tracker status.", "source_ds": ["YOUR_DATA_SOURCE_ID"]}
+  ],
+  "sections": { "summits": {}, "in_flight": {} },
+  "teachings": { "primary_ds": ["YOUR_DATA_SOURCE_ID"], "secondary_ds": ["YOUR_DATA_SOURCE_ID"] },
+  "daily_focus": ["Focus 1", "Focus 2", "Focus 3"],
+  "identity": { "line1": "YOUR IDENTITY STATEMENT", "line2": "YOUR IDENTITY STATEMENT", "line3": "YOUR IDENTITY STATEMENT" }
+}

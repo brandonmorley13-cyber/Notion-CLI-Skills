@@ -1,0 +1,13 @@
+[
+  {
+    "match": "Example checklist item title",
+    "categories": ["Frontend"],
+    "content": {
+      "Overview": [["para", "What this item is and why it blocks launch."], ["para", "Done = the finished state, concretely."]],
+      "To-Do Items": [["todo", "A concrete sub-task naming a real file/service."], ["todo", "Another sub-task."]],
+      "Plan of Action": [["num", "Ordered step that executes the to-dos."]],
+      "Frontend impact": [["bullet", "Views / design tokens / accessibility touched."]],
+      "Related": [["para", "Area: X  ·  Models/Docs: ...  ·  links to sibling rows"]]
+    }
+  }
+]
