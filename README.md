@@ -1,16 +1,26 @@
-# Notion CLI Skills
+# Notion-CLI-Skills — Notion **CLI** skills & agents
 
-Specific, callable Notion-based skills that use Notion to its fullest — project management, documentation, personal growth, business management, and more. The Notion connection uses a **CLI (not MCP)**, configured to work with Claude Code.
+Home for Claude skills and subagents that work with Notion through the **`ntn` CLI** (not the MCP
+connector), configured for Claude Code. For the MCP-connector equivalent, see the companion repo
+[NotionSkills](https://github.com/brandonmorley13/NotionSkills).
 
-## How this project works
+Skills are **designed and specced here, built elsewhere** — each finished design ends as a single
+paste-ready Claude Code prompt.
 
-Every skill starts as a conversation, not code.
+## How it works
+1. **Iron out the goal first** — interrogate the idea, surface flaws, sharpen the design before code.
+2. **Design here, build elsewhere** — this repo holds designs/specs, not implementations.
+3. **End with a Claude Code prompt** — each finalized design produces one self-contained prompt.
 
-1. **Iron out the goal first.** Fully define what a skill is meant to achieve — interrogate the idea, surface flaws, push back, and sharpen the design before any code.
-2. **Design here, build elsewhere.** This repo holds the designs and specs; skills aren't implemented in this workspace.
-3. **End with a Claude Code prompt.** Each finalized design produces a single, self-contained prompt that can be pasted into Claude Code to build exactly what was designed.
+## What goes here
+Any skill or agent whose Notion I/O runs through the `ntn` CLI (token read from
+`.claude/settings.local.json`, git-ignored).
 
-## Structure
-
+## Layout
+- `skills/<name>/` — one folder per skill: design/`SKILL.md` + `README.md`.
+- `agents/` — subagent definitions these skills invoke.
 - `CLAUDE.md` — project guide and working rules for Claude Code.
-- Skill designs and their ready-to-run Claude Code prompts (added as they're finalized).
+
+## CLI setup
+Put a Notion integration token in `.claude/settings.local.json` as `env.NOTION_API_TOKEN`
+(git-ignored) with `NOTION_KEYRING=0`, then drive Notion through the `ntn` CLI.
